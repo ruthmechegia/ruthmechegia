@@ -20,7 +20,7 @@ I'm a Management Information Systems graduate from Minnesota State University, M
 - **Business:** Shopify
 
 ## How to reach me
-- 💼 LinkedIn: [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/ruth-mechegia-02553a233)
+- 💼 LinkedIn: [linkedin.com/in/ruth-mechegia-02553a233](https://www.linkedin.com/in/ruth-mechegia-02553a233)
 <!--
 - 📧 Email: your-email@example.com
 - 🌐 Portfolio: add link here
