@@ -1,4 +1,4 @@
-# ሰላም፣ ሩት እባላለሁ👋 Hi, I'm Ruth
+# ሰላም፣ ሩት እባላለሁ 👋 Hi, I'm Ruth
 
 ## Who I am
 I'm a Management Information Systems major at Minnesota State University, Mankato. I'm looking for **Associate Product Manager** roles and related work in product analysis, UX research and technical project management. I like turning user research and data into product decisions, and I've spent four years delivering projects with real clients and teams.
